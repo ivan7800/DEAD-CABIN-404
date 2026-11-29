@@ -33,12 +33,13 @@ test('pixel art renders every room and enemy with the scene module frozen',()=>{
 });
 test('premium atlases render all states locally and standalone embeds every asset',()=>{
  const vm=require('node:vm'),ctx={globalThis:{}};
- for(const name of ['engine','art','premium-art','chapter-art','scene-art','pixel-art-32a','premium-atlases-33d'])vm.runInNewContext(read(`js/${name}.js`),ctx);
+ for(const name of ['engine','art','premium-art','chapter-art','scene-art','pixel-art-32a','premium-atlases-33e'])vm.runInNewContext(read(`js/${name}.js`),ctx);
  const {DeadCabinArt:A,DeadCabinEngine:E,DeadCabinSceneArt:S,DeadCabinChapterArt:C}=ctx.globalThis;
  for(let i=0;i<25;i++)assert.match(A.roomArt(i,true),/rooms-premium\.webp/);
  assert.match(A.roomArt(22,true),/viewBox="300 300 100 100"/);
  assert.doesNotMatch(A.roomArt(22,true),/<image[^>]+[xy]="-/);
- assert.match(A.miniature("hero"),/<svg style="overflow:hidden"/);
+ assert.match(A.miniature("hero"),/<svg style="overflow:hidden;width:25%;height:25%"/);
+ assert.match(A.miniature("hero"),/viewBox="0 0 100 200"/);
  for(let i=1;i<=8;i++)assert.match(C.render(i),/chapters-premium\.webp/);
  for(const type of ['hero',...Object.keys(E.ENEMY_TYPES)])assert.match(A.miniature(type),/creatures-premium\.webp/);
  for(const id of ['scout','medic','occultist'])assert.match(A.portraitArt(id),/portraits-premium\.webp/);
