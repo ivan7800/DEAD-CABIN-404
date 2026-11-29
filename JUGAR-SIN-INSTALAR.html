@@ -793,6 +793,9 @@ body{
   border-bottom-color:#bc96655c;
   box-shadow:0 12px 36px #0008;
 }
+.header-art{z-index:0}
+.site-header:after{z-index:1}
+.header-inner{z-index:2}
 .site-header:before{
   content:"";position:absolute;inset:auto 0 0;height:1px;z-index:2;
   background:linear-gradient(90deg,transparent,#c9a66f88 18%,#dbc08b 50%,#c9a66f88 82%,transparent);
@@ -811,8 +814,8 @@ body{
 .cabin-roof,.cabin-body{
   filter:drop-shadow(0 4px 8px #000d);
 }
-.cabin-roof{background:#111a17}
-.cabin-body{background:#111a17;box-shadow:inset 0 0 0 1px #80684c55}
+.cabin-roof{background:#111a17;filter:drop-shadow(0 0 4px #c8a36b66)}
+.cabin-body{background:linear-gradient(90deg,#17201b,#0b100f);border:1px solid #80684c;box-shadow:inset 0 0 0 1px #80684c55}
 .cabin-window{border:1px solid #e7c58a;box-shadow:0 0 18px 9px #e7a55755,0 0 52px 24px #e7a55724}
 
 /* Recessed walnut board with brass inlay and a restrained felt center. */
