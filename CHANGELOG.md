@@ -1,3 +1,8 @@
+## Arte 3.2 — Horror de mesa en pixel art
+- Dibujos SVG geométricos locales para 25 casillas, 8 capítulos, salas, supervivientes y criaturas; detalles deterministas por habitación.
+- Paleta de madera, latón, luz cálida y sombras frías; arte de carta heredado y legible.
+- El motor y el esquema de guardado v4 permanecen intactos. HTML autónomo y caché PWA actualizados.
+
 ## 2.10.1 — Pruebas de estrategia y comparativa de campañas
 - Comparación reproducible de dos políticas, con las mismas semillas.
 - Nueva prueba de integridad de políticas y documento de límites de la simulación.

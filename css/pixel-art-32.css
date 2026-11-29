@@ -1,0 +1,19 @@
+/* 3.2: materiales del tablero y capas de arte de píxel. Reglas y tipografía existentes se conservan. */
+.pixel-art{shape-rendering:crispEdges;image-rendering:pixelated}
+.tile .pixel-art{display:block;width:100%;height:100%}
+.tile.revealed .room-art{filter:brightness(1.12) contrast(1.08)}
+.tile.unseen .room-art{filter:brightness(1.1)}
+.tile .room-label{z-index:5}
+.tile .coord{z-index:5}
+.tile .token-row{z-index:6}
+.tile .rift-symbol,.tile .clue-symbol,.tile .barricade-symbol{z-index:7;text-shadow:0 2px 3px #000}
+.token-row .miniature-art{image-rendering:pixelated;shape-rendering:crispEdges}
+.portrait .pixel-art,.chapter-art.pixel-art,.event-card .pixel-art{image-rendering:pixelated;shape-rendering:crispEdges}
+.cinematic-room-visual .pixel-art{image-rendering:pixelated;shape-rendering:crispEdges}
+.card-art .pixel-art{display:block;width:100%;height:100%}
+.site-header .header-art{filter:contrast(1.13) saturate(.8)}
+.board-mat{background:linear-gradient(145deg,#25362e,#14221d 70%,#101a16)}
+.tile.reachable{outline-width:2px}
+.tile.attackable{outline-width:3px}
+@media(max-width:600px){.tile .room-label{font-size:clamp(7px,1.8vw,9px);line-height:1.15}.token-row .miniature-art{min-width:21px}}
+@media(prefers-reduced-motion:reduce){.pixel-art,.pixel-art *{animation:none!important;transition:none!important}}

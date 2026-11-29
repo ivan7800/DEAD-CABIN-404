@@ -1,3 +1,5 @@
+> **Arte 3.2:** salas, fichas, retratos, escenas y láminas de capítulo con píxeles geométricos originales. Las cartas conservan sus 24 motivos propios y la UI su tipografía legible. Véase [QA.md](QA.md).
+
 > **Estado actual: v3.0 RC6 + pulido visual 3.1** — dirección de arte cohesionada, legibilidad reforzada del tablero y revisión visual en Chromium de escritorio. Las limitaciones de revisión móvil y de dispositivos físicos siguen en [QA.md](QA.md).
 
 > **Versión candidata v3.0 RC2:** nueva escenografía contextual y escenas de encuentro; detalles en `RELEASE-v3.0-RC2.md`. No publicada en GitHub.

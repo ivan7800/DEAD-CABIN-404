@@ -1,3 +1,14 @@
+# QA — Arte 3.2 (29-11-2026)
+
+- SHA inicial de `main`: `5a0ee7290ed1925629e48b61e0aef374c0b50155`.
+- Los 25 mosaicos se renderizaron en una lámina SVG reproducible mediante Node e Inkscape y se inspeccionaron a 180 píxeles por casilla.
+- Chromium local no arranca: el lanzador `/usr/bin/chromium` apunta a `/usr/lib/chromium/chromium`, inexistente. No se atribuyen capturas de navegador a este cambio.
+- Quedan pendientes capturas reales del juego actualizado en escritorio y móvil, cartas, encuentros, finales, Safari físico y lector de pantalla.
+- Los 24 motivos originales de carta y los componentes de texto siguen siendo vectoriales para conservar su lectura.
+- Motor y formato de guardado v4 sin cambios.
+
+---
+
 # QA — Pulido visual 3.1 (29-11-2026)
 
 ## Comprobaciones de este cambio
