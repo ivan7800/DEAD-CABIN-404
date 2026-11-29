@@ -1,0 +1,114 @@
+/* v3.1 · Dirección de arte integrada: tablero como objeto físico, luz cinematográfica
+   y componentes de juego de mesa. Presentation only; gameplay state is untouched. */
+:root{
+  --dc-wood-light:#a87a4c;
+  --dc-wood-dark:#201713;
+  --dc-brass:#d3b47c;
+  --dc-parchment:#e1d1ad;
+  --dc-ember:#d06450;
+}
+
+body{
+  background:
+    radial-gradient(ellipse 50% 35% at 78% 16%,#78603b22,transparent 76%),
+    radial-gradient(ellipse 85% 65% at 52% 0%,#29342e 0%,#111615 48%,#090b0b 100%);
+}
+
+.site-header{
+  border-bottom-color:#bc96655c;
+  box-shadow:0 12px 36px #0008;
+}
+.site-header:before{
+  content:"";position:absolute;inset:auto 0 0;height:1px;z-index:2;
+  background:linear-gradient(90deg,transparent,#c9a66f88 18%,#dbc08b 50%,#c9a66f88 82%,transparent);
+}
+.brand-emblem{
+  border-color:#d0ad70;
+  box-shadow:inset 0 0 0 5px #2d2c24,0 0 22px #d2a35c24;
+}
+
+/* Recessed walnut board with brass inlay and a restrained felt center. */
+.board-frame{
+  border:1px solid #bd9662;
+  border-radius:7px;
+  padding:15px;
+  background:
+    linear-gradient(135deg,#714b32 0%,#35251c 18%,#241a16 52%,#5a3c2a 100%);
+  box-shadow:0 22px 65px #000d,inset 0 0 0 4px #17110e,inset 0 0 0 6px #8c6743;
+}
+.board-frame:before,.board-frame:after{
+  top:4px;color:#e2c58c;text-shadow:0 1px 4px #000;font-size:18px;
+}
+.board-border{
+  border:4px solid #17120f;
+  border-radius:3px;
+  box-shadow:0 0 0 1px #c1a06b,inset 0 0 48px #000b;
+}
+.board-mat{
+  padding:8px;
+  background:
+    radial-gradient(ellipse at 48% 38%,#27352d 0%,#17211d 58%,#0e1512 100%);
+}
+.board-mat:before{
+  content:"";position:absolute;inset:8px;z-index:7;pointer-events:none;
+  border:1px solid #b99a654f;
+  box-shadow:inset 0 0 0 3px #080c0b55;
+}
+.board{gap:5px}
+.tile{
+  border:1px solid #a07d55;
+  border-radius:2px;
+  box-shadow:inset 0 0 0 2px #090b0a88,inset 0 8px 16px #c2a36a0b,0 2px 3px #000a;
+}
+.tile.revealed .room-art{filter:brightness(1.08) contrast(1.13) saturate(.91)}
+.tile.revealed:hover .room-art,.tile.revealed:focus-visible .room-art{filter:brightness(1.22) contrast(1.12) saturate(1.08)}
+.tile.unseen{border-color:#657065}
+.tile.unseen .room-art{filter:brightness(.73) saturate(.52)}
+.tile .coord{color:#f3dfb8;text-shadow:0 1px 5px #000}
+.tile .room-label{
+  background:linear-gradient(90deg,#17140fdd,#1b1711f2 25%,#1b1711f2 75%,#17140fdd);
+  border-top:1px solid #bd9b6547;color:#f0dfbd;
+}
+.tile.reachable{outline-color:#b8d8ab;box-shadow:inset 0 0 18px #b4e4ae35,0 0 13px #a8d6a955}
+.tile.attackable{outline-color:#f08a70}
+.tile.here{outline-color:#f2d28e;box-shadow:inset 0 0 24px #f0cf8144,0 0 17px #e9c17972}
+.token-row .miniature-art{filter:drop-shadow(0 4px 3px #000c)}
+
+/* Keep the large room illustration and chapter plates on the same material palette. */
+.cinematic-room{
+  border:1px solid #b08a59;border-radius:4px;
+  background:linear-gradient(125deg,#28241d,#141a18 68%,#252019);
+  box-shadow:0 16px 38px #0009,inset 0 0 0 3px #141512,inset 0 0 0 4px #8d6d48;
+}
+.cinematic-room-visual{border-right:2px solid #b08a59}
+.cinematic-room-caption{background:linear-gradient(115deg,#2a261edb,#101615 88%)}
+.chapter-illustration,.chapter-thumb{
+  border-color:#b08a59;
+  box-shadow:0 12px 30px #0008,inset 0 0 0 2px #171411;
+}
+.chapter-art{filter:contrast(1.1) saturate(.88)}
+
+/* Cards read like illustrated artifacts from the same tabletop set. */
+.event-card{
+  border-color:#b89a6a;
+  background:linear-gradient(145deg,#29251d,#171918 67%,#242019);
+  box-shadow:0 12px 30px #0009,inset 0 0 0 2px #100f0c,inset 0 0 0 3px #846644;
+}
+.event-card:before{border-color:#d0ad70}
+.sheet,.history-panel,.mission-panel{
+  border-color:#81694b;
+  background:linear-gradient(150deg,#292c27,#171a18 74%);
+}
+.section-head{border-bottom-color:#9d7b526e}
+.tool-btn,.act,.item,.utility-actions button{border-radius:3px}
+
+@media(max-width:650px){
+  .board-frame{padding:9px;border-radius:4px}
+  .board-mat{padding:4px}
+  .board-mat:before{inset:4px}
+  .board{gap:3px}
+  .tile{box-shadow:inset 0 0 0 1px #090b0a88,0 1px 2px #0009}
+}
+@media(prefers-reduced-motion:reduce){
+  .tile,.tile .room-art{transition:none!important}
+}
