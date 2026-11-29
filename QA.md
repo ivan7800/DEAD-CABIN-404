@@ -2,8 +2,8 @@
 
 - SHA inicial de `main`: `5a0ee7290ed1925629e48b61e0aef374c0b50155`.
 - Los 25 mosaicos se renderizaron en una lámina SVG reproducible mediante Node e Inkscape y se inspeccionaron a 180 píxeles por casilla.
-- Chromium local no arranca: el lanzador `/usr/bin/chromium` apunta a `/usr/lib/chromium/chromium`, inexistente. No se atribuyen capturas de navegador a este cambio.
-- Quedan pendientes capturas reales del juego actualizado en escritorio y móvil, cartas, encuentros, finales, Safari físico y lector de pantalla.
+- Chromium local no arranca: el lanzador `/usr/bin/chromium` apunta a `/usr/lib/chromium/chromium`, inexistente. La página publicada sí se inspeccionó en Chromium de escritorio: prólogo, tablero, retrato, sala ampliada y carta inicial. Se confirmó la carga de `pixel-art-32a.js` tras la segunda publicación.
+- Quedan pendientes capturas de móvil, cartas reveladas, encuentros, finales, Safari físico y lector de pantalla.
 - Los 24 motivos originales de carta y los componentes de texto siguen siendo vectoriales para conservar su lectura.
 - Motor y formato de guardado v4 sin cambios.
 
