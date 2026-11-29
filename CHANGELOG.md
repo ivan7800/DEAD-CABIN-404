@@ -146,3 +146,10 @@
 - El cierre se activa mediante ESCAPAR tras completar el objetivo y llegar a Entrada; una segunda pulsación cierra la expedición.
 - Siete desenlaces pueden otorgar recursos concretos en el siguiente capítulo, sin alterar el formato de guardado v4.
 - Cierre específico del capítulo 8, con opción de escribir o dejar en blanco la última página.
+## 3.1 — Pulido visual de la mesa y sus componentes (29-11-2026)
+- Cabecera ajustada para escritorio amplio; silueta de la cabaña y ventana con mayor separación del fondo.
+- Casillas desconocidas algo más visibles sin quitarles el velo; marcos de tablero y estados conservan sus acentos.
+- Cartas vuelven a mostrar papel claro con tinta oscura y marcos/brillos coordinados con la mesa.
+- Se retira `zz-test.txt`, archivo temporal de prueba que había llegado al repositorio.
+- Verificación del navegador publicado en Chromium de escritorio; sin certificación visual de móvil físico.
+- Sin cambios de reglas ni de formato de guardado v4; se regenera el HTML autónomo y se renueva la caché PWA.

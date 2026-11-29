@@ -26,6 +26,19 @@ body{
   border-color:#d0ad70;
   box-shadow:inset 0 0 0 5px #2d2c24,0 0 22px #d2a35c24;
 }
+@media(min-width:1100px){
+  .header-inner{align-items:center;padding-top:18px;padding-bottom:18px}
+  .brand h1{font-size:clamp(32px,3vw,41px);white-space:nowrap}
+  .brand p{font-size:9px;letter-spacing:.14em;white-space:nowrap}
+  .header-tools{gap:6px}
+  .tool-btn{padding:9px 10px;font-size:10px}
+}
+.cabin-roof,.cabin-body{
+  filter:drop-shadow(0 4px 8px #000d);
+}
+.cabin-roof{background:#111a17}
+.cabin-body{background:#111a17;box-shadow:inset 0 0 0 1px #80684c55}
+.cabin-window{border:1px solid #e7c58a;box-shadow:0 0 18px 9px #e7a55755,0 0 52px 24px #e7a55724}
 
 /* Recessed walnut board with brass inlay and a restrained felt center. */
 .board-frame{
@@ -63,7 +76,8 @@ body{
 .tile.revealed .room-art{filter:brightness(1.08) contrast(1.13) saturate(.91)}
 .tile.revealed:hover .room-art,.tile.revealed:focus-visible .room-art{filter:brightness(1.22) contrast(1.12) saturate(1.08)}
 .tile.unseen{border-color:#657065}
-.tile.unseen .room-art{filter:brightness(.73) saturate(.52)}
+.tile.unseen .room-art{filter:brightness(.91) saturate(.62)}
+.tile.unseen .unknown-mark{color:#c5b790;text-shadow:0 1px 4px #000,0 0 14px #c8b78338}
 .tile .coord{color:#f3dfb8;text-shadow:0 1px 5px #000}
 .tile .room-label{
   background:linear-gradient(90deg,#17140fdd,#1b1711f2 25%,#1b1711f2 75%,#17140fdd);
@@ -91,8 +105,9 @@ body{
 /* Cards read like illustrated artifacts from the same tabletop set. */
 .event-card{
   border-color:#b89a6a;
-  background:linear-gradient(145deg,#29251d,#171918 67%,#242019);
-  box-shadow:0 12px 30px #0009,inset 0 0 0 2px #100f0c,inset 0 0 0 3px #846644;
+  --card-ink:#241d1b;
+  background:linear-gradient(145deg,#ead8b4 2%,#c8b08a 65%,#e0c59c 100%);
+  box-shadow:0 12px 30px #0009,inset 0 0 0 2px #100f0c,inset 0 0 0 4px #d7bc8b;
 }
 .event-card:before{border-color:#d0ad70}
 .sheet,.history-panel,.mission-panel{

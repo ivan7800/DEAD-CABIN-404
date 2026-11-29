@@ -1,3 +1,22 @@
+# QA — Pulido visual 3.1 (29-11-2026)
+
+## Comprobaciones de este cambio
+
+- Página publicada inspeccionada en Chromium de escritorio a 1363 × 1023 px: pantalla de introducción y tablero inicial. Se observaron el encabezado, el marco del tablero, casillas desconocidas, panel del superviviente y jerarquía de acciones.
+- `npm test`: 112/112 pruebas superadas.
+- `npm run build:single`: HTML autónomo regenerado.
+- `python3 tests/test_launcher.py`: servidor local responde correctamente.
+- `git diff --check`: limpio.
+- No se modificaron `js/engine.js`, la versión de partida ni su esquema; se conserva el guardado v4.
+
+## Límites de revisión visual
+
+- La revisión humana automatizada se realizó en Chromium de escritorio. No se comprobó iPhone Safari, Steam Deck, lector de pantalla ni hardware físico.
+- No se pudo ejecutar `tests/browser_smoke.py` en este entorno de shell porque falta el binario Chromium (`/usr/lib/chromium/chromium`). La inspección del sitio publicado se hizo en el navegador separado.
+- La campaña no se completó manualmente de principio a fin; CI cubre pruebas automatizadas, no una partida humana completa.
+
+---
+
 # QA v2.8 — Balance y campañas encadenadas
 
 ## Evidencia reproducible
