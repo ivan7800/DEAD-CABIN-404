@@ -23,7 +23,7 @@ test('illustrations cover all 25 rooms and 7 enemy variants',()=>{
 });
 test('pixel art renders every room and enemy with the scene module frozen',()=>{
  const vm=require('node:vm'),ctx={globalThis:{}};
- for(const name of ['engine','art','premium-art','chapter-art','scene-art','pixel-art'])vm.runInNewContext(read(`js/${name}.js`),ctx);
+ for(const name of ['engine','art','premium-art','chapter-art','scene-art','pixel-art-32a'])vm.runInNewContext(read(`js/${name}.js`),ctx);
  const {DeadCabinArt:A,DeadCabinEngine:E,DeadCabinSceneArt:S,DeadCabinChapterArt:C}=ctx.globalThis;
  assert.equal(new Set(E.ROOM_TYPES.map((_,i)=>A.roomArt(i,true))).size,25);
  assert.match(A.roomArt(0,false),/pixel-art/);
