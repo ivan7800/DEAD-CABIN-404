@@ -31,3 +31,15 @@ test('pixel art renders every room and enemy with the scene module frozen',()=>{
  assert.match(S.render(E.createGame(1),E),/premium-scene-art pixel-art/);
  for(let i=1;i<=8;i++)assert.match(C.render(i),/chapter-art pixel-art/);
 });
+test('premium atlases render all states locally and standalone embeds every asset',()=>{
+ const vm=require('node:vm'),ctx={globalThis:{}};
+ for(const name of ['engine','art','premium-art','chapter-art','scene-art','pixel-art-32a','premium-atlases'])vm.runInNewContext(read(`js/${name}.js`),ctx);
+ const {DeadCabinArt:A,DeadCabinEngine:E,DeadCabinSceneArt:S,DeadCabinChapterArt:C}=ctx.globalThis;
+ for(let i=0;i<25;i++)assert.match(A.roomArt(i,true),/rooms-premium\.webp/);
+ for(let i=1;i<=8;i++)assert.match(C.render(i),/chapters-premium\.webp/);
+ for(const type of ['hero',...Object.keys(E.ENEMY_TYPES)])assert.match(A.miniature(type),/creatures-premium\.webp/);
+ for(const id of ['scout','medic','occultist'])assert.match(A.portraitArt(id),/portraits-premium\.webp/);
+ assert.match(S.render(E.createGame(1),E),/rooms-premium\.webp/);
+ const html=read('JUGAR-SIN-INSTALAR.html');assert.equal((html.match(/data:image\/webp;base64,/g)||[]).length,4);
+ for(const name of ['rooms','chapters','creatures','portraits'])assert.ok(fs.existsSync(path.join(root,`assets/art/${name}-premium.webp`)));
+});

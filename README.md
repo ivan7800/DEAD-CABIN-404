@@ -1,3 +1,5 @@
+> **Arte premium 3.3:** atlas WebP originales para 16 tipos de sala, ocho capítulos, criaturas y tres retratos. Las 25 casillas usan esos escenarios según su tipo y conservan sus estados y etiquetas. Recursos locales, incluidos en la PWA y el HTML autónomo.
+
 > **Arte 3.2:** salas, fichas, retratos, escenas y láminas de capítulo con píxeles geométricos originales. Las cartas conservan sus 24 motivos propios y la UI su tipografía legible. Véase [QA.md](QA.md).
 
 > **Estado actual: v3.0 RC6 + pulido visual 3.1** — dirección de arte cohesionada, legibilidad reforzada del tablero y revisión visual en Chromium de escritorio. Las limitaciones de revisión móvil y de dispositivos físicos siguen en [QA.md](QA.md).

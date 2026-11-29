@@ -1,3 +1,13 @@
+# QA — Arte premium 3.3 (29-11-2026)
+
+- Inicio: `e9ebf4ec33b45e60840e02d420cb5333b0d1edb4` en `main`.
+- Cuatro atlas WebP locales (aprox. 1,7 MB sumados), 16 composiciones de sala, ocho de capítulo, ocho personajes/criaturas y tres retratos. Las 25 casillas comparten composición cuando tienen el mismo tipo; el nombre, posición y estados siguen siendo propios.
+- HTML autónomo incrusta los cuatro atlas; PWA los precarga. No cambió `js/engine.js` ni el guardado v4.
+- Las 24 cartas de acontecimiento conservan sus ilustraciones vectoriales originales y texto accesible.
+- Chromium local no arranca por el binario `/usr/lib/chromium/chromium` ausente. Se requiere inspección publicada en navegador tras el despliegue y prueba física de móvil y campaña.
+
+---
+
 # QA — Arte 3.2 (29-11-2026)
 
 - SHA inicial de `main`: `5a0ee7290ed1925629e48b61e0aef374c0b50155`.
