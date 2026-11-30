@@ -4,7 +4,7 @@
 - Cuatro atlas WebP originales, 16 composiciones de sala, ocho de capítulo, ocho personajes/criaturas y tres retratos. Las 25 casillas comparten composición cuando tienen el mismo tipo; el nombre, posición y estados siguen siendo propios. El atlas de criaturas se conserva como fuente; ocho recortes individuales de 160 × 320 se usan en ejecución.
 - HTML autónomo incrusta tres atlas y los ocho sprites; PWA los precarga. No cambió `js/engine.js` ni el guardado v4.
 - Las 24 cartas de acontecimiento conservan sus ilustraciones vectoriales originales y texto accesible.
-- Chromium local no arranca por el binario `/usr/lib/chromium/chromium` ausente. En Pages se detectó una casilla sin imagen por un recorte SVG con coordenadas negativas; se corrigió con ventanas SVG positivas. Las capturas siguientes mostraron que las fichas mezclaban siluetas por reglas CSS antiguas. Se sustituyó ese recorte por ocho sprites individuales; se requiere comprobación publicada tras el despliegue y prueba física de móvil y campaña.
+- Chromium local no arranca por el binario `/usr/lib/chromium/chromium` ausente. En Pages se detectó una casilla sin imagen por un recorte SVG con coordenadas negativas; se corrigió con ventanas SVG positivas. Las capturas siguientes mostraron que las fichas mezclaban siluetas por reglas CSS antiguas. Se sustituyó ese recorte por ocho sprites individuales. En Pages, con `premium-atlases-33g.js`, se capturaron el prólogo, el tablero con Entrada y la ficha de Alex: la ficha muestra una sola silueta. También se observó el retrato y la carta en espera. Pendientes: prueba física de móvil y recorrido completo de la campaña.
 
 ---
 
