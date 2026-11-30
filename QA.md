@@ -1,10 +1,10 @@
 # QA — Arte premium 3.3 (29-11-2026)
 
 - Inicio: `e9ebf4ec33b45e60840e02d420cb5333b0d1edb4` en `main`.
-- Cuatro atlas WebP locales (aprox. 1,7 MB sumados), 16 composiciones de sala, ocho de capítulo, ocho personajes/criaturas y tres retratos. Las 25 casillas comparten composición cuando tienen el mismo tipo; el nombre, posición y estados siguen siendo propios.
-- HTML autónomo incrusta los cuatro atlas; PWA los precarga. No cambió `js/engine.js` ni el guardado v4.
+- Cuatro atlas WebP originales, 16 composiciones de sala, ocho de capítulo, ocho personajes/criaturas y tres retratos. Las 25 casillas comparten composición cuando tienen el mismo tipo; el nombre, posición y estados siguen siendo propios. El atlas de criaturas se conserva como fuente; ocho recortes individuales de 160 × 320 se usan en ejecución.
+- HTML autónomo incrusta tres atlas y los ocho sprites; PWA los precarga. No cambió `js/engine.js` ni el guardado v4.
 - Las 24 cartas de acontecimiento conservan sus ilustraciones vectoriales originales y texto accesible.
-- Chromium local no arranca por el binario `/usr/lib/chromium/chromium` ausente. En Pages se detectó una casilla sin imagen por un recorte SVG con coordenadas negativas; se corrigió con ventanas SVG positivas. La siguiente captura mostró que una ficha dejaba ver el sprite contiguo; se añadió recorte explícito a las ventanas internas y se versionó de nuevo el recurso. Se requiere comprobación publicada tras el despliegue y prueba física de móvil y campaña.
+- Chromium local no arranca por el binario `/usr/lib/chromium/chromium` ausente. En Pages se detectó una casilla sin imagen por un recorte SVG con coordenadas negativas; se corrigió con ventanas SVG positivas. Las capturas siguientes mostraron que las fichas mezclaban siluetas por reglas CSS antiguas. Se sustituyó ese recorte por ocho sprites individuales; se requiere comprobación publicada tras el despliegue y prueba física de móvil y campaña.
 
 ---
 

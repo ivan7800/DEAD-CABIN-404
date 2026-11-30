@@ -1,4 +1,4 @@
-> **Arte premium 3.3:** atlas WebP originales para 16 tipos de sala, ocho capítulos, criaturas y tres retratos. Las 25 casillas usan esos escenarios según su tipo y conservan sus estados y etiquetas. Recursos locales, incluidos en la PWA y el HTML autónomo.
+> **Arte premium 3.3:** atlas WebP originales para 16 tipos de sala, ocho capítulos y tres retratos. Ocho sprites individuales de superviviente, criaturas y jefes se recortaron del atlas de personajes para que ninguna ficha muestre figuras vecinas. Las 25 casillas conservan sus estados y etiquetas. Recursos locales, incluidos en la PWA y el HTML autónomo.
 
 > **Arte 3.2:** salas, fichas, retratos, escenas y láminas de capítulo con píxeles geométricos originales. Las cartas conservan sus 24 motivos propios y la UI su tipografía legible. Véase [QA.md](QA.md).
 

@@ -1,7 +1,8 @@
 ## Arte premium 3.3 — Escenarios e imágenes integrados
+- Las ocho miniaturas usan sprites locales individuales (160 × 320) extraídos del atlas original; esto corrige la mezcla de siluetas vista en el tablero publicado.
 - Cuatro atlas originales y optimizados: 16 interiores, ocho capítulos, ocho siluetas de personajes/criaturas y tres retratos.
 - Casillas y vista de sala usan encuadres propios del atlas; el capítulo muestra una lámina narrativa distinta. Indicadores de amenaza, pista, grieta y maldición siguen encima del arte.
-- HTML autónomo incrusta los cuatro WebP y la PWA los guarda para jugar sin red. Reglas y esquema de guardado v4 intactos.
+- HTML autónomo incrusta los tres atlas usados en ejecución y ocho sprites; la PWA los guarda para jugar sin red. El atlas de criaturas se conserva como fuente. Reglas y esquema de guardado v4 intactos.
 
 ## Arte 3.2 — Horror de mesa en pixel art
 - Dibujos SVG geométricos locales para 25 casillas, 8 capítulos, salas, supervivientes y criaturas; detalles deterministas por habitación.
